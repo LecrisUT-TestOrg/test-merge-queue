@@ -1,0 +1,10 @@
+targets:
+  - fedora-rawhide
+
+jobs:
+  - job: tests
+    trigger: commit
+    skip_build: true
+  - job: tests
+    trigger: pull_request
+    skip_build: true
